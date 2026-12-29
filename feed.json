@@ -1,8 +1,46 @@
 {
  "generatedAt": "2026-12-29T07:02:51.026Z",
+ "lastSuccessfulSyncAt": "2026-12-29T10:05:21Z",
  "source": "ImmoGo dnevno skupljanje (javni portali) — samo osnovni podaci i link ka originalnom oglasu",
  "legalNote": "Samo činjenice (grad, kirija, sobe, m², datum, izvor) i link. Bez kopiranih naslova, opisa, fotografija i logotipa portala. Oglas pripada oglašivaču/portalu; uklanjanje: milospetr712@gmail.com",
  "count": 1013,
+ "previousCount": 1013,
+ "cityCounts": {
+  "Augsburg": 34,
+  "Berlin": 47,
+  "Bielefeld": 37,
+  "Bochum": 37,
+  "Bonn": 40,
+  "Bremen": 37,
+  "Dortmund": 34,
+  "Dresden": 52,
+  "Duisburg": 39,
+  "Düsseldorf": 47,
+  "Essen": 53,
+  "Frankfurt am Main": 43,
+  "Hamburg": 54,
+  "Hannover": 50,
+  "Karlsruhe": 32,
+  "Köln": 53,
+  "Leipzig": 53,
+  "Mannheim": 60,
+  "München": 42,
+  "Münster": 29,
+  "Nürnberg": 29,
+  "Stuttgart": 42,
+  "Wiesbaden": 31,
+  "Wuppertal": 38
+ },
+ "validation": {
+  "inputListings": 1013,
+  "invalid": {},
+  "duplicatesRemoved": 0,
+  "snapshots": 1,
+  "validUnique": 1013,
+  "retainedCities": [],
+  "previousCount": 1013,
+  "newCount": 1013
+ },
  "listings": [
   {
    "id": "1019",
@@ -9046,7 +9084,7 @@
    "furnished": false,
    "balcony": true,
    "portal": "Kleinanzeigen",
-   "url": "http://kleinanzeigen.de/s-anzeige/moderne-2-zkb-wohnung-zu-sofort-fussbodenheizung-loggia-parkplatz-zentral-provisionsfrei/3560516047-203-13",
+   "url": "https://kleinanzeigen.de/s-anzeige/moderne-2-zkb-wohnung-zu-sofort-fussbodenheizung-loggia-parkplatz-zentral-provisionsfrei/3560516047-203-13",
    "date": "2026-12-28"
   },
   {
@@ -15199,5 +15237,6 @@
    "url": "https://mapio.net/expose/101313416/",
    "date": "2026-12-26"
   }
- ]
+ ],
+ "checksum": "6f9cf79d704f0bb8bdc4085a1b1792a9201cf65eeab2b53bb85fe1c62d2417b5"
 }
