@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-29T07:02:51.026Z",
- "lastSuccessfulSyncAt": "2026-12-29T10:05:21Z",
+ "lastSuccessfulSyncAt": "2026-12-29T16:54:35Z",
  "source": "ImmoGo dnevno skupljanje (javni portali) — samo osnovni podaci i link ka originalnom oglasu",
  "legalNote": "Samo činjenice (grad, kirija, sobe, m², datum, izvor) i link. Bez kopiranih naslova, opisa, fotografija i logotipa portala. Oglas pripada oglašivaču/portalu; uklanjanje: milospetr712@gmail.com",
  "count": 1013,
@@ -37,6 +37,8 @@
   "duplicatesRemoved": 0,
   "snapshots": 1,
   "validUnique": 1013,
+  "possibleDuplicateGroups": 9,
+  "possibleDuplicateListings": 18,
   "retainedCities": [],
   "previousCount": 1013,
   "newCount": 1013
@@ -5275,7 +5277,9 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/1-zimmer-wohnung-im-4-og/a/acbd5416/?geoUrlId=hannover",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "possibleDuplicate": true,
+   "duplicateGroup": "eb6041fb11d9"
   },
   {
    "id": "670",
@@ -5290,7 +5294,9 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101636387/",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "possibleDuplicate": true,
+   "duplicateGroup": "f087fe9f712e"
   },
   {
    "id": "669",
@@ -5395,7 +5401,9 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/NfIGp3hdSfvfwFkvjov1ar/",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "possibleDuplicate": true,
+   "duplicateGroup": "21748c7e1e2f"
   },
   {
    "id": "662",
@@ -5410,7 +5418,9 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/erstbezug-nach-modernisierung-3-zimmer-wohnung-ebk-stellplatz/a/c08eb278/?geoUrlId=dresden",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "possibleDuplicate": true,
+   "duplicateGroup": "83ca2320e200"
   },
   {
    "id": "661",
@@ -6850,7 +6860,9 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/moeblierte-wohnung-auf-zeit-zu-vermieten/a/07aa3f1d/?geoUrlId=frankfurt-main",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "possibleDuplicate": true,
+   "duplicateGroup": "56068fcae2bb"
   },
   {
    "id": "565",
@@ -7495,7 +7507,9 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101654044/",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "possibleDuplicate": true,
+   "duplicateGroup": "01d89481b11c"
   },
   {
    "id": "522",
@@ -7720,7 +7734,9 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/1-zimmer-wohnung-im-4-og/a/6e8ed477/?geoUrlId=hannover",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "eb6041fb11d9"
   },
   {
    "id": "507",
@@ -7765,7 +7781,9 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/BFri9YgkrCbAZKlCNr4xce/",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "f087fe9f712e"
   },
   {
    "id": "504",
@@ -8005,7 +8023,9 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101505100/",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "21748c7e1e2f"
   },
   {
    "id": "488",
@@ -8635,7 +8655,9 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101522441/",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "83ca2320e200"
   },
   {
    "id": "446",
@@ -14005,7 +14027,9 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/erstbezug-nach-sanierung-und-neumoeblierung-modern-eingerichtete-wohnung-in-toller-nordendlage/a/3630660c/?geoUrlId=frankfurt-main",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "56068fcae2bb"
   },
   {
    "id": "88",
@@ -14500,7 +14524,9 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101534458/",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "252fa9cc5eb1"
   },
   {
    "id": "55",
@@ -14590,7 +14616,9 @@
    "balcony": false,
    "portal": "www.wohnung-jetzt.de",
    "url": "https://www.wohnung-jetzt.de/exposee/9702825/75487211/",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "cf0e6ca38ac4"
   },
   {
    "id": "49",
@@ -14620,7 +14648,9 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101684180/",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "possibleDuplicate": true,
+   "duplicateGroup": "2bc562a58740"
   },
   {
    "id": "47",
@@ -14710,7 +14740,9 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/schoene-1-zimmer-wohnung-im-2-og-gegenueber-schloss-ma-23qm-in-mannheim-zentrum/a/410ecdca/?geoUrlId=mannheim",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "possibleDuplicate": true,
+   "duplicateGroup": "cf0e6ca38ac4"
   },
   {
    "id": "41",
@@ -14815,7 +14847,9 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/qNsYnCebjstRqtzkRZlchE/",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "possibleDuplicate": true,
+   "duplicateGroup": "252fa9cc5eb1"
   },
   {
    "id": "34",
@@ -14890,7 +14924,9 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/xRuj6XbBrRNmBDnkm0D1cH/",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "possibleDuplicate": true,
+   "duplicateGroup": "2bc562a58740"
   },
   {
    "id": "29",
@@ -15040,7 +15076,9 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/yNtqPrR4AjA7oeBEtxjMLu/",
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "possibleDuplicate": true,
+   "duplicateGroup": "01d89481b11c"
   },
   {
    "id": "19",
@@ -15238,5 +15276,5 @@
    "date": "2026-12-26"
   }
  ],
- "checksum": "6f9cf79d704f0bb8bdc4085a1b1792a9201cf65eeab2b53bb85fe1c62d2417b5"
+ "checksum": "c459346cd41bb9b26af5692c3b6d7f5ce33761affba0f6935f923d0b5bd24963"
 }
