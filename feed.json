@@ -1,35 +1,35 @@
 {
  "generatedAt": "2026-12-29T07:02:51.026Z",
- "lastSuccessfulSyncAt": "2026-12-29T16:54:35Z",
+ "lastSuccessfulSyncAt": "2026-12-29T17:53:33Z",
  "source": "ImmoGo dnevno skupljanje (javni portali) — samo osnovni podaci i link ka originalnom oglasu",
  "legalNote": "Samo činjenice (grad, kirija, sobe, m², datum, izvor) i link. Bez kopiranih naslova, opisa, fotografija i logotipa portala. Oglas pripada oglašivaču/portalu; uklanjanje: milospetr712@gmail.com",
- "count": 1013,
+ "count": 959,
  "previousCount": 1013,
  "cityCounts": {
-  "Augsburg": 34,
-  "Berlin": 47,
-  "Bielefeld": 37,
-  "Bochum": 37,
-  "Bonn": 40,
-  "Bremen": 37,
-  "Dortmund": 34,
-  "Dresden": 52,
-  "Duisburg": 39,
+  "Augsburg": 33,
+  "Berlin": 45,
+  "Bielefeld": 36,
+  "Bochum": 36,
+  "Bonn": 38,
+  "Bremen": 35,
+  "Dortmund": 33,
+  "Dresden": 50,
+  "Duisburg": 37,
   "Düsseldorf": 47,
   "Essen": 53,
-  "Frankfurt am Main": 43,
-  "Hamburg": 54,
-  "Hannover": 50,
-  "Karlsruhe": 32,
+  "Frankfurt am Main": 41,
+  "Hamburg": 53,
+  "Hannover": 48,
+  "Karlsruhe": 27,
   "Köln": 53,
-  "Leipzig": 53,
-  "Mannheim": 60,
-  "München": 42,
+  "Leipzig": 52,
+  "Mannheim": 43,
+  "München": 41,
   "Münster": 29,
-  "Nürnberg": 29,
-  "Stuttgart": 42,
-  "Wiesbaden": 31,
-  "Wuppertal": 38
+  "Nürnberg": 25,
+  "Stuttgart": 41,
+  "Wiesbaden": 28,
+  "Wuppertal": 35
  },
  "validation": {
   "inputListings": 1013,
@@ -37,11 +37,52 @@
   "duplicatesRemoved": 0,
   "snapshots": 1,
   "validUnique": 1013,
-  "possibleDuplicateGroups": 9,
-  "possibleDuplicateListings": 18,
+  "removedNotAllowlisted": 54,
+  "removedNotAllowlistedByHost": {
+   "24immo.net": 1,
+   "adam.immobilien": 1,
+   "bundi-immobilien.de": 1,
+   "cityimmobilien-nbg.de": 1,
+   "expose.api.vonovia.de": 2,
+   "hb-hb-immobilien.de": 1,
+   "housinganywhere.com": 5,
+   "immendo.de": 1,
+   "immobilien.sparkasse.de": 1,
+   "immobiliensuche.vbhi.de": 1,
+   "immonad.de": 1,
+   "irp-cdn.multiscreensite.com": 1,
+   "ls-stuttgart.de": 1,
+   "rentberry.com": 1,
+   "rentola.de": 1,
+   "wunder-production-uploads.s3.amazonaws.com": 1,
+   "www.athaus.ai": 2,
+   "www.bezrealitky.com": 1,
+   "www.immobilien.de": 5,
+   "www.immowelt.at": 1,
+   "www.mauris-immobilien.de": 2,
+   "www.meinestadt.de": 9,
+   "www.nib.de": 2,
+   "www.ohne-makler.at": 1,
+   "www.ohne-makler.net": 1,
+   "www.paul-partner.com": 2,
+   "www.quoka.de": 1,
+   "www.schneiderimmo.de": 1,
+   "www.wohnung-jetzt.de": 4,
+   "www.xpatrentals.com": 1
+  },
+  "removedTooOld": 0,
+  "maxAgeDays": 14,
+  "allowedHosts": [
+   "mapio.net",
+   "markt.de",
+   "immobilienscout24.de",
+   "kleinanzeigen.de"
+  ],
+  "possibleDuplicateGroups": 8,
+  "possibleDuplicateListings": 16,
   "retainedCities": [],
   "previousCount": 1013,
-  "newCount": 1013
+  "newCount": 959
  },
  "listings": [
   {
@@ -237,51 +278,6 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101459934/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "1006",
-   "city": "Wiesbaden",
-   "district": "",
-   "postalCode": "65185",
-   "warmRent": 930,
-   "kaltRent": 800,
-   "rooms": 1,
-   "area": 35.8,
-   "furnished": true,
-   "balcony": false,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/29999031",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "1005",
-   "city": "Wiesbaden",
-   "district": "Rheingauviertel",
-   "postalCode": "65197",
-   "warmRent": 1170,
-   "kaltRent": 990,
-   "rooms": 2.5,
-   "area": 70,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.paul-partner.com",
-   "url": "https://www.paul-partner.com/property/neu-top-grundriss-in-stadtnaher-lage-mit-2-balkonen-sofort-zuschlagen/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "1004",
-   "city": "Wiesbaden",
-   "district": "Bergkirchenviertel",
-   "postalCode": "65183",
-   "warmRent": 900,
-   "kaltRent": 650,
-   "rooms": 2,
-   "area": 37.15,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.paul-partner.com",
-   "url": "https://www.paul-partner.com/property/jetzt-entdecken-charmante-altbauwohnung-mit-moderner-einbaukueche/",
    "date": "2026-12-29"
   },
   {
@@ -930,21 +926,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "960",
-   "city": "Augsburg",
-   "district": "Haunstetten",
-   "postalCode": "86179",
-   "warmRent": 899,
-   "kaltRent": 699,
-   "rooms": 1,
-   "area": 34,
-   "furnished": true,
-   "balcony": true,
-   "portal": "www.ohne-makler.at",
-   "url": "https://www.ohne-makler.at/immobilie/qw7g9m/print/",
-   "date": "2026-12-29"
-  },
-  {
    "id": "959",
    "city": "Augsburg",
    "district": "Lechviertel, östl. Ulrichsviertel",
@@ -1047,21 +1028,6 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/top-lage-top-zuschnitt-top-aussicht/a/c1657a7d/?geoUrlId=karlsruhe",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "952",
-   "city": "Karlsruhe",
-   "district": "Südweststadt",
-   "postalCode": "76137",
-   "warmRent": 3204,
-   "kaltRent": 2894,
-   "rooms": 4,
-   "area": 139,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/30051906",
    "date": "2026-12-29"
   },
   {
@@ -1197,66 +1163,6 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/PM7o2PR5103SPW05yN8V24/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "942",
-   "city": "Karlsruhe",
-   "district": "Waldstadt",
-   "postalCode": "76139",
-   "warmRent": 1650,
-   "kaltRent": 1350,
-   "rooms": 4,
-   "area": 87,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/30051897",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "941",
-   "city": "Karlsruhe",
-   "district": "Innenstadt-West",
-   "postalCode": "76133",
-   "warmRent": null,
-   "kaltRent": 1250,
-   "rooms": 3,
-   "area": 85,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.wohnung-jetzt.de",
-   "url": "https://www.wohnung-jetzt.de/exposee/9702825/75728161/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "940",
-   "city": "Karlsruhe",
-   "district": "Südweststadt",
-   "postalCode": "76137",
-   "warmRent": 3401,
-   "kaltRent": 3071,
-   "rooms": 3.5,
-   "area": 148,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/30051907",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "939",
-   "city": "Karlsruhe",
-   "district": "Oststadt",
-   "postalCode": "76131",
-   "warmRent": 1014.08,
-   "kaltRent": 855.63,
-   "rooms": 2,
-   "area": 63.38,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/29945217",
    "date": "2026-12-29"
   },
   {
@@ -2235,21 +2141,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "873",
-   "city": "Bonn",
-   "district": "Beuel-Ost",
-   "postalCode": "53229",
-   "warmRent": null,
-   "kaltRent": 528,
-   "rooms": 1.5,
-   "area": 56,
-   "furnished": false,
-   "balcony": false,
-   "portal": "athaus.ai",
-   "url": "https://www.athaus.ai/de/immobilien/bonn/wohnung-142615",
-   "date": "2026-12-29"
-  },
-  {
    "id": "872",
    "city": "Bonn",
    "district": "Bonn-Zentrum",
@@ -2277,21 +2168,6 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101654489/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "870",
-   "city": "Bonn",
-   "district": "Mehlem",
-   "postalCode": "53179",
-   "warmRent": 1743,
-   "kaltRent": 1350,
-   "rooms": 3,
-   "area": 81,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/30044348",
    "date": "2026-12-29"
   },
   {
@@ -2865,21 +2741,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "831",
-   "city": "Bielefeld",
-   "district": "Brackwede",
-   "postalCode": "33647",
-   "warmRent": 1459,
-   "kaltRent": 1089,
-   "rooms": 2,
-   "area": 91,
-   "furnished": false,
-   "balcony": true,
-   "portal": "adam.immobilien",
-   "url": "https://adam.immobilien/immobilien/wohnung-etagenwohnung-in-bielefeld-mieten-aig-791/?pdf",
-   "date": "2026-12-29"
-  },
-  {
    "id": "830",
    "city": "Bielefeld",
    "district": "Mitte",
@@ -3117,21 +2978,6 @@
    "balcony": true,
    "portal": "markt.de",
    "url": "https://www.markt.de/frisch-renovierte-3-zimmer-wohnung-mit-2-balkonen-in-wuppertal-zu-vermieten/a/3d620c33/?geoUrlId=wuppertal",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "814",
-   "city": "Wuppertal",
-   "district": "Heckinghausen",
-   "postalCode": "42289",
-   "warmRent": 1495,
-   "kaltRent": 1195,
-   "rooms": 3,
-   "area": 128,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/30028147",
    "date": "2026-12-29"
   },
   {
@@ -3510,21 +3356,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "788",
-   "city": "Wuppertal",
-   "district": "Heckinghausen",
-   "postalCode": "42289",
-   "warmRent": null,
-   "kaltRent": 540,
-   "rooms": 1,
-   "area": 45,
-   "furnished": true,
-   "balcony": false,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/29968865",
-   "date": "2026-12-29"
-  },
-  {
    "id": "787",
    "city": "Wuppertal",
    "district": "Barmen",
@@ -3642,21 +3473,6 @@
    "balcony": true,
    "portal": "ImmobilienScout24",
    "url": "https://www.immobilienscout24.de/expose/400046947?utm_medium=social&utm_source=facebook&utm_campaign=residential_expose_share&utm_content=residential_expose_share",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "779",
-   "city": "Wuppertal",
-   "district": "Uellendahl-Katernberg",
-   "postalCode": "42111",
-   "warmRent": 560,
-   "kaltRent": 440,
-   "rooms": 1,
-   "area": 47,
-   "furnished": false,
-   "balcony": true,
-   "portal": "bundi-immobilien.de",
-   "url": "https://bundi-immobilien.de/immobilie/1-zimmer-wohnung-mit-grossem-suedwest-balkon-in-wuppertal/",
    "date": "2026-12-29"
   },
   {
@@ -4200,21 +4016,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "742",
-   "city": "Bochum",
-   "district": "Günnigfeld",
-   "postalCode": "44866",
-   "warmRent": 824,
-   "kaltRent": 599,
-   "rooms": 3,
-   "area": 57,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.immobilien.de",
-   "url": "https://www.immobilien.de/expose/10144691",
-   "date": "2026-12-29"
-  },
-  {
    "id": "741",
    "city": "Duisburg",
    "district": "Friemersheim",
@@ -4452,21 +4253,6 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/DPVNKfWZG2H8J2bl49Q8md/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "725",
-   "city": "Duisburg",
-   "district": "Meiderich",
-   "postalCode": "47137",
-   "warmRent": 1200,
-   "kaltRent": null,
-   "rooms": 3,
-   "area": 75,
-   "furnished": true,
-   "balcony": true,
-   "portal": "immendo.de",
-   "url": "https://immendo.de/duisburg/ag415442/",
    "date": "2026-12-29"
   },
   {
@@ -4785,21 +4571,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "703",
-   "city": "Duisburg",
-   "district": "Hamborn",
-   "postalCode": "47166",
-   "warmRent": 900,
-   "kaltRent": 650,
-   "rooms": 3,
-   "area": 82,
-   "furnished": true,
-   "balcony": true,
-   "portal": "www.immobilien.de",
-   "url": "https://www.immobilien.de/expose/10144548",
-   "date": "2026-12-29"
-  },
-  {
    "id": "702",
    "city": "Nürnberg",
    "district": "St. Johannis",
@@ -4920,51 +4691,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "694",
-   "city": "Nürnberg",
-   "district": "Altstadt",
-   "postalCode": "90402",
-   "warmRent": 990,
-   "kaltRent": null,
-   "rooms": 2,
-   "area": 50,
-   "furnished": true,
-   "balcony": true,
-   "portal": "www.nib.de",
-   "url": "https://www.nib.de/expose/dazcutqd.pdf",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "693",
-   "city": "Nürnberg",
-   "district": "Altstadt",
-   "postalCode": "90402",
-   "warmRent": 850,
-   "kaltRent": null,
-   "rooms": 1,
-   "area": 55,
-   "furnished": true,
-   "balcony": true,
-   "portal": "www.nib.de",
-   "url": "https://www.nib.de/expose/tsrlkugc.pdf",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "692",
-   "city": "Nürnberg",
-   "district": "Ziegelstein",
-   "postalCode": "90411",
-   "warmRent": 1470,
-   "kaltRent": 1150,
-   "rooms": 3,
-   "area": 91,
-   "furnished": false,
-   "balcony": true,
-   "portal": "cityimmobilien-nbg.de",
-   "url": "https://cityimmobilien-nbg.de/immobilien/wohnung-etagenwohnung-in-nuernberg-mieten-m261160/?pdf",
-   "date": "2026-12-29"
-  },
-  {
    "id": "691",
    "city": "Nürnberg",
    "district": "Schweinau",
@@ -4992,21 +4718,6 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/101676231/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "689",
-   "city": "Nürnberg",
-   "district": "Bleiweißviertel",
-   "postalCode": "90461",
-   "warmRent": null,
-   "kaltRent": 515,
-   "rooms": 1,
-   "area": 32,
-   "furnished": false,
-   "balcony": false,
-   "portal": "immobilien.sparkasse.de",
-   "url": "https://immobilien.sparkasse.de/expose/FID-F14-436-501.html",
    "date": "2026-12-29"
   },
   {
@@ -5326,21 +5037,6 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/wTCpXt8seN6l5P0sO9yBw9/",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "667",
-   "city": "Hannover",
-   "district": "Südstadt",
-   "postalCode": "30169",
-   "warmRent": 679,
-   "kaltRent": 499,
-   "rooms": 1,
-   "area": 33.49,
-   "furnished": false,
-   "balcony": false,
-   "portal": "immobiliensuche.vbhi.de",
-   "url": "https://immobiliensuche.vbhi.de/immobilien/wohnung-etagenwohnung-in-hannover-mieten-4551/?pdf",
    "date": "2026-12-29"
   },
   {
@@ -6803,21 +6499,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "569",
-   "city": "Frankfurt am Main",
-   "district": "Niederrad",
-   "postalCode": "60528",
-   "warmRent": 1795,
-   "kaltRent": 1395,
-   "rooms": 1,
-   "area": 38,
-   "furnished": false,
-   "balcony": false,
-   "portal": "Immowelt",
-   "url": "https://www.immowelt.at/expose/0da7b95b-3c04-4885-93d8-cd63c8aecf1c",
-   "date": "2026-12-29"
-  },
-  {
    "id": "568",
    "city": "Frankfurt am Main",
    "district": "",
@@ -7557,21 +7238,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "519",
-   "city": "Mannheim",
-   "district": "Sandhofen",
-   "postalCode": "68307",
-   "warmRent": null,
-   "kaltRent": 790,
-   "rooms": 3,
-   "area": 76,
-   "furnished": false,
-   "balcony": false,
-   "portal": "athaus.ai",
-   "url": "https://www.athaus.ai/de/immobilien/sandhofen/3-zimmer-wohnung-144282",
-   "date": "2026-12-29"
-  },
-  {
    "id": "518",
    "city": "Mannheim",
    "district": "Neckarau",
@@ -7978,21 +7644,6 @@
    "balcony": true,
    "portal": "ImmobilienScout24",
    "url": "https://www.immobilienscout24.de/expose/142716090?utm_medium=social&utm_source=facebook&utm_campaign=residential_expose_share&utm_content=residential_expose_share",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "491",
-   "city": "Hannover",
-   "district": "Herrenhausen",
-   "postalCode": "30419",
-   "warmRent": null,
-   "kaltRent": 529,
-   "rooms": 1,
-   "area": null,
-   "furnished": true,
-   "balcony": false,
-   "portal": "www.quoka.de",
-   "url": "https://www.quoka.de/anzeigen/immobilienmarkt/vermietungen/vermietung-wohnungen/vermietung-1-zimmer-wohnungen/anzeige/1-zkb-30419-hannover-nahe-luh-cmg-fur-ss-27-28/i357id12e9d17de12053eg4e48307f1f.html",
    "date": "2026-12-28"
   },
   {
@@ -8418,21 +8069,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "462",
-   "city": "Dresden",
-   "district": "",
-   "postalCode": "01069",
-   "warmRent": 881,
-   "kaltRent": null,
-   "rooms": 2,
-   "area": 50,
-   "furnished": true,
-   "balcony": true,
-   "portal": "rentola.de",
-   "url": "https://rentola.de/en/listings/moblierte-2-zimmer-wohnung-50-m2-mit-balkon-und-traumhaftem-ausblick-881-warmmiete-p515d26",
-   "date": "2026-12-28"
-  },
-  {
    "id": "461",
    "city": "Dresden",
    "district": "Südvorstadt",
@@ -8777,21 +8413,6 @@
    "balcony": true,
    "portal": "ImmobilienScout24",
    "url": "https://www.immobilienscout24.de/expose/400405287?utm_medium=social&utm_source=facebook&utm_campaign=residential_expose_share&utm_content=residential_expose_share",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "438",
-   "city": "Dresden",
-   "district": "Friedrichstadt",
-   "postalCode": "01067",
-   "warmRent": null,
-   "kaltRent": 550,
-   "rooms": 1,
-   "area": 39,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.immobilien.de",
-   "url": "https://www.immobilien.de/expose/10138354",
    "date": "2026-12-28"
   },
   {
@@ -9167,36 +8788,6 @@
    "balcony": false,
    "portal": "ImmobilienScout24",
    "url": "https://www.immobilienscout24.de/expose/173458689#/",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "412",
-   "city": "Bremen",
-   "district": "Schwachhausen",
-   "postalCode": "28209",
-   "warmRent": 2000,
-   "kaltRent": 1600,
-   "rooms": 3.5,
-   "area": 127,
-   "furnished": true,
-   "balcony": false,
-   "portal": "hb-hb-immobilien.de",
-   "url": "https://hb-hb-immobilien.de/immobilien/grosszuegiges-altbauwohnen-mit-geplanter-moeblierung-wg-potenzial-f2ac4f/?pdf",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "411",
-   "city": "Bremen",
-   "district": "Vegesack",
-   "postalCode": "28759",
-   "warmRent": null,
-   "kaltRent": 480,
-   "rooms": 1.5,
-   "area": 44,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.immobilien.de",
-   "url": "https://www.immobilien.de/expose/10140711",
    "date": "2026-12-28"
   },
   {
@@ -10070,21 +9661,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "352",
-   "city": "Leipzig",
-   "district": "Kleinzschocher",
-   "postalCode": "04229",
-   "warmRent": 490,
-   "kaltRent": 390,
-   "rooms": 1,
-   "area": 43,
-   "furnished": true,
-   "balcony": false,
-   "portal": "wunder-production-uploads.s3.amazonaws.com",
-   "url": "https://wunder-production-uploads.s3.amazonaws.com/uploads/listing_pdf/UTQHUH/BVjGsIoD6ZH8qAYjAobavA/WunderAgent_Expose_UTQHUH_Schwartzestrasse_20_04229_Leipzig_Deutschland_de.pdf",
-   "date": "2026-12-28"
-  },
-  {
    "id": "351",
    "city": "Leipzig",
    "district": "Probstheida",
@@ -10592,21 +10168,6 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/EHMbI3vVttIVzklsoiLpxq/",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "317",
-   "city": "Stuttgart",
-   "district": "Sonnenberg",
-   "postalCode": "70597",
-   "warmRent": 1550,
-   "kaltRent": 1250,
-   "rooms": 3,
-   "area": 90.8,
-   "furnished": false,
-   "balcony": true,
-   "portal": "ls-stuttgart.de",
-   "url": "https://ls-stuttgart.de/immobilienangebote/wohnung-in-stuttgart-mieten-2025-6440/?pdf",
    "date": "2026-12-28"
   },
   {
@@ -11705,21 +11266,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "243",
-   "city": "Hamburg",
-   "district": "",
-   "postalCode": "20095",
-   "warmRent": 1000,
-   "kaltRent": 1000,
-   "rooms": 1,
-   "area": 23.81,
-   "furnished": true,
-   "balcony": false,
-   "portal": "www.schneiderimmo.de",
-   "url": "https://www.schneiderimmo.de/immobilien/wohnung-apartment-in-hamburg-mieten-125121?pdf",
-   "date": "2026-12-28"
-  },
-  {
    "id": "242",
    "city": "Hamburg",
    "district": "Ottensen",
@@ -12107,21 +11653,6 @@
    "balcony": true,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/wWjdIdD0OWlDGkn2S6p5HV/",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "216",
-   "city": "München",
-   "district": "Schwabing",
-   "postalCode": "80801",
-   "warmRent": 985,
-   "kaltRent": 860,
-   "rooms": 1,
-   "area": 39.06,
-   "furnished": false,
-   "balcony": false,
-   "portal": "irp-cdn.multiscreensite.com",
-   "url": "https://irp-cdn.multiscreensite.com/1ef17e3c/files/uploaded/Expos%C3%A9_94946687_M%C3%BCnchen_R%C3%B6merstr_hdPK8QVTl6C6RWVT9zZe.1.pdf",
    "date": "2026-12-28"
   },
   {
@@ -12635,21 +12166,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "181",
-   "city": "Berlin",
-   "district": "Friedrichsfelde",
-   "postalCode": "10315",
-   "warmRent": 1195,
-   "kaltRent": 978,
-   "rooms": 1,
-   "area": 39,
-   "furnished": false,
-   "balcony": true,
-   "portal": "24immo.net",
-   "url": "https://24immo.net/expose/TSFu02EzUNMm20tyZz4PP4/",
-   "date": "2026-12-28"
-  },
-  {
    "id": "180",
    "city": "Berlin",
    "district": "Rummelsburg",
@@ -12917,21 +12433,6 @@
    "balcony": false,
    "portal": "Kleinanzeigen",
    "url": "https://www.kleinanzeigen.de/s-anzeige/vermiete-moeblierte-1-zimmer-wohnung-nahe-alexanderplatz/3602502032-203-3492",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "162",
-   "city": "Berlin",
-   "district": "Charlottenburg",
-   "postalCode": "14057",
-   "warmRent": 4198.2,
-   "kaltRent": 3900,
-   "rooms": 6,
-   "area": 160,
-   "furnished": true,
-   "balcony": true,
-   "portal": "www.immobilien.de",
-   "url": "https://www.immobilien.de/expose/10143922",
    "date": "2026-12-28"
   },
   {
@@ -13595,21 +13096,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "117",
-   "city": "Dortmund",
-   "district": "Hostedde",
-   "postalCode": "44329",
-   "warmRent": 820,
-   "kaltRent": 700,
-   "rooms": 3,
-   "area": 80,
-   "furnished": false,
-   "balcony": true,
-   "portal": "immonad.de",
-   "url": "https://immonad.de/immobilien/wohnung-dachgeschosswohnung-in-dortmund-mieten-am2612268/?pdf",
-   "date": "2026-12-28"
-  },
-  {
    "id": "116",
    "city": "Dortmund",
    "district": "Marten",
@@ -14152,21 +13638,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "80",
-   "city": "Frankfurt am Main",
-   "district": "",
-   "postalCode": "",
-   "warmRent": 2490,
-   "kaltRent": null,
-   "rooms": null,
-   "area": 68,
-   "furnished": true,
-   "balcony": true,
-   "portal": "www.xpatrentals.com",
-   "url": "https://www.xpatrentals.com/item/description?item_id=48137849",
-   "date": "2026-12-28"
-  },
-  {
    "id": "79",
    "city": "Frankfurt am Main",
    "district": "Bockenheim",
@@ -14604,23 +14075,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "50",
-   "city": "Mannheim",
-   "district": "Zentrum",
-   "postalCode": "68161",
-   "warmRent": 760,
-   "kaltRent": 550,
-   "rooms": 1,
-   "area": 23,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.wohnung-jetzt.de",
-   "url": "https://www.wohnung-jetzt.de/exposee/9702825/75487211/",
-   "date": "2026-12-28",
-   "possibleDuplicate": true,
-   "duplicateGroup": "cf0e6ca38ac4"
-  },
-  {
    "id": "49",
    "city": "Mannheim",
    "district": "Seckenheim",
@@ -14668,36 +14122,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "46",
-   "city": "Mannheim",
-   "district": "Neckarau",
-   "postalCode": "68199",
-   "warmRent": 1070,
-   "kaltRent": 800,
-   "rooms": 2,
-   "area": 50,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.ohne-makler.net",
-   "url": "https://www.ohne-makler.net/immobilie/x2jc7y/print/",
-   "date": "2026-12-27"
-  },
-  {
-   "id": "45",
-   "city": "Mannheim",
-   "district": "Neckarau",
-   "postalCode": "68199",
-   "warmRent": 813.05,
-   "kaltRent": 541.05,
-   "rooms": 2,
-   "area": 55.08,
-   "furnished": false,
-   "balcony": false,
-   "portal": "expose.api.vonovia.de",
-   "url": "https://expose.api.vonovia.de/api/v1/Public/Pdf/0623720007?shortExpose=false",
-   "date": "2026-12-27"
-  },
-  {
    "id": "44",
    "city": "Mannheim",
    "district": "Oststadt",
@@ -14740,98 +14164,6 @@
    "balcony": false,
    "portal": "markt.de",
    "url": "https://www.markt.de/schoene-1-zimmer-wohnung-im-2-og-gegenueber-schloss-ma-23qm-in-mannheim-zentrum/a/410ecdca/?geoUrlId=mannheim",
-   "date": "2026-12-27",
-   "possibleDuplicate": true,
-   "duplicateGroup": "cf0e6ca38ac4"
-  },
-  {
-   "id": "41",
-   "city": "Mannheim",
-   "district": "Sandhofen",
-   "postalCode": "68307",
-   "warmRent": 1040,
-   "kaltRent": 790,
-   "rooms": 3,
-   "area": 76,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.wohnung-jetzt.de",
-   "url": "https://www.wohnung-jetzt.de/exposee/8934809/75695533/",
-   "date": "2026-12-27"
-  },
-  {
-   "id": "40",
-   "city": "Mannheim",
-   "district": "Neckarau",
-   "postalCode": "",
-   "warmRent": 1070,
-   "kaltRent": 800,
-   "rooms": null,
-   "area": 50,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.wohnung-jetzt.de",
-   "url": "https://www.wohnung-jetzt.de/exposee/8934809/75400850/",
-   "date": "2026-12-27"
-  },
-  {
-   "id": "39",
-   "city": "Mannheim",
-   "district": "Sandhofen",
-   "postalCode": "68307",
-   "warmRent": 1550,
-   "kaltRent": 1100,
-   "rooms": 3.5,
-   "area": 114,
-   "furnished": false,
-   "balcony": false,
-   "portal": "www.meinestadt.de",
-   "url": "https://www.meinestadt.de/expose/30023969",
-   "date": "2026-12-27"
-  },
-  {
-   "id": "38",
-   "city": "Mannheim",
-   "district": "Neckarau",
-   "postalCode": "68199",
-   "warmRent": 1738.38,
-   "kaltRent": 1108.38,
-   "rooms": 4,
-   "area": 121.8,
-   "furnished": false,
-   "balcony": false,
-   "portal": "expose.api.vonovia.de",
-   "url": "https://expose.api.vonovia.de/api/v1/Public/Pdf/0623730004?shortExpose=false",
-   "date": "2026-12-27"
-  },
-  {
-   "id": "37",
-   "city": "Mannheim",
-   "district": "Sandhofen",
-   "postalCode": "68307",
-   "warmRent": null,
-   "kaltRent": 930,
-   "rooms": 3.5,
-   "area": 107,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.mauris-immobilien.de",
-   "url": "https://www.mauris-immobilien.de/wordpress/wp-content/uploads/2025/09/Expose_Grosszuegige-Wohnung-mit-2-Baedern-Balkon-und-Garage-in-ruhiger-Lage.pdf",
-   "date": "2026-12-27"
-  },
-  {
-   "id": "36",
-   "city": "Mannheim",
-   "district": "Sandhofen",
-   "postalCode": "68307",
-   "warmRent": null,
-   "kaltRent": 850,
-   "rooms": 2,
-   "area": 77,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.mauris-immobilien.de",
-   "url": "https://www.mauris-immobilien.de/wordpress/wp-content/uploads/2026/05/Expose_Renovierte-und-offen-geschnittene-Wohnung-mit-Balkon-und-Tiefgaragenstellplatz-3.pdf",
    "date": "2026-12-27"
   },
   {
@@ -14929,21 +14261,6 @@
    "duplicateGroup": "2bc562a58740"
   },
   {
-   "id": "29",
-   "city": "Mannheim",
-   "district": "Neckarstadt-Ost",
-   "postalCode": "",
-   "warmRent": 895,
-   "kaltRent": null,
-   "rooms": 1,
-   "area": 21,
-   "furnished": true,
-   "balcony": true,
-   "portal": "HousingAnywhere",
-   "url": "https://housinganywhere.com/room/ut1628759/de/Mannheim/k-fertaler-stra-e",
-   "date": "2026-12-26"
-  },
-  {
    "id": "28",
    "city": "Mannheim",
    "district": "Lindenhof",
@@ -14956,81 +14273,6 @@
    "balcony": false,
    "portal": "mapio.net",
    "url": "https://mapio.net/expose/VrQmuFmZxoc6fXv3fA3loz/",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "27",
-   "city": "Mannheim",
-   "district": "",
-   "postalCode": "",
-   "warmRent": null,
-   "kaltRent": null,
-   "rooms": 1,
-   "area": 22,
-   "furnished": true,
-   "balcony": false,
-   "portal": "rentberry.com",
-   "url": "https://rentberry.com/de/apartments/180030884-studio-ihk-rhein-neckar-gebaude-l2-5-10-68161-mannheim-germany",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "26",
-   "city": "Mannheim",
-   "district": "",
-   "postalCode": "",
-   "warmRent": 2497,
-   "kaltRent": null,
-   "rooms": null,
-   "area": 70,
-   "furnished": true,
-   "balcony": false,
-   "portal": "HousingAnywhere",
-   "url": "https://housinganywhere.com/room/ut1757333/de/Mannheim/g7",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "25",
-   "city": "Mannheim",
-   "district": "Neckarau",
-   "postalCode": "",
-   "warmRent": 1320,
-   "kaltRent": null,
-   "rooms": 1,
-   "area": 54,
-   "furnished": true,
-   "balcony": false,
-   "portal": "HousingAnywhere",
-   "url": "https://housinganywhere.com/room/ut1640616/de/Mannheim/rheingoldstra-e",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "24",
-   "city": "Mannheim",
-   "district": "",
-   "postalCode": "",
-   "warmRent": 895,
-   "kaltRent": null,
-   "rooms": 1,
-   "area": 21,
-   "furnished": true,
-   "balcony": true,
-   "portal": "HousingAnywhere",
-   "url": "https://housinganywhere.com/room/ut1628759/de/Mannheim/k-fertaler-stra-e?affiliate_partner_id=113003&utm_content=Ludwigshafen%20am%20Rhein&utm_medium=affiliate&utm_source=ImmoScout24DE",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "23",
-   "city": "Mannheim",
-   "district": "Käfertal",
-   "postalCode": "",
-   "warmRent": null,
-   "kaltRent": null,
-   "rooms": 1,
-   "area": 50,
-   "furnished": false,
-   "balcony": true,
-   "portal": "www.bezrealitky.com",
-   "url": "https://www.bezrealitky.com/properties-flats-houses/1095590-nabidka-pronajem-bytu-dornheimer-ring-81-mannheim",
    "date": "2026-12-26"
   },
   {
@@ -15108,21 +14350,6 @@
    "balcony": false,
    "portal": "Mapio",
    "url": "https://mapio.net/expose/ohEsiNWOK5xuu1aDbIRewl/",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "15",
-   "city": "Mannheim",
-   "district": "",
-   "postalCode": "",
-   "warmRent": null,
-   "kaltRent": null,
-   "rooms": 1,
-   "area": 35,
-   "furnished": true,
-   "balcony": false,
-   "portal": "HousingAnywhere",
-   "url": "https://housinganywhere.com/room/ut1513345/de/Mannheim/k-the-kollwitz-stra-e",
    "date": "2026-12-26"
   },
   {
@@ -15276,5 +14503,5 @@
    "date": "2026-12-26"
   }
  ],
- "checksum": "c459346cd41bb9b26af5692c3b6d7f5ce33761affba0f6935f923d0b5bd24963"
+ "checksum": "30920864c364d0d7548c3650844824f3e6f261b635ac425c309063ca90bc1e99"
 }
